@@ -95,3 +95,7 @@ The number is an example, not a fixed selector. Refs reset as the page changes, 
 ## When not to use Grip
 
 If a documented API or a local file provides the data directly, use it instead of driving a browser. Grip is useful when the task needs the actual browser session or a human handoff.
+
+## When not to use Grip
+
+If you only need data from a documented API or a static file, use that direct source instead of driving a browser. Grip is useful when the task needs the actual browser and a person may need to take over.
