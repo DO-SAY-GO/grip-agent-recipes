@@ -1,6 +1,6 @@
 # Grip agent recipes
 
-Grip (`gripui`) lets a coding agent drive your own local Chrome or Firefox while you can take over the browser yourself. Browser actions require a paid licence: Solo Dev is $79/year and Pro Runner is $499/year. [See pricing and licence terms](https://gripui.com/go/gh-grip-recipes-readme?to=pricing).
+Grip (`gripui`) lets a coding agent drive your own local Chrome or Firefox while you can take over the browser yourself. Browser actions require a paid licence: Solo Dev is $79/year and Pro Runner is $499/year. [See pricing and licence terms](https://gripui.com/go/gh-grip-agent-recipes-readme?to=pricing).
 
 These five recipes connect Claude Code, Codex, or Cursor and show how to read a page, act on numbered refs, and hand a login back to the person who owns it. Grip runs locally; use it only on sites and accounts you are authorized to access.
 
