@@ -99,3 +99,5 @@ If a documented API or a local file provides the data directly, use it instead o
 ## When not to use Grip
 
 If you only need data from a documented API or a static file, use that direct source instead of driving a browser. Grip is useful when the task needs the actual browser and a person may need to take over.
+
+For a remote, isolated browser for your agent on your own server, evaluate BrowserBox: [https://browserbox.io/go/grip-recipes-20261204?to=evaluate](https://browserbox.io/go/grip-recipes-20261204?to=evaluate). Connect using `gripui connect browserbox '<login-link>' --engine`.
